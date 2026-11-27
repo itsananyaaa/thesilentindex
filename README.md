@@ -17,7 +17,7 @@
 Developed for the **ART CODE Virtual Hackathon**  
 **Theme:** *Art • Culture • Heritage*  
 **Challenge Track:** `PS-01: Living Heritage, Searchable (Cultural Preservation)`  
-**Team Members:** **Ananya Biju** &bull; **Angel Maria Ben**
+**Team Members:** **Ananya Biju** &bull; **Angel Maria Ben**, S5 CSA
 
 ---
 
