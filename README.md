@@ -10,7 +10,7 @@
  |____/___|_____|_____|_| \_|\____|_____| |___|_| \_|____/|_____/_/\_\
 ```
 
-### *Because what is missing from history matters too.*
+### *Because what is missing from history matters.*
 
 **Museum-Grade Cultural Collection Auditing & Intelligence Platform for Indian Heritage**
 
